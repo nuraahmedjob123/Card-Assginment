@@ -1,0 +1,24 @@
+.parent{
+    width: 600px;
+    height: 220px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    align-items: center;
+    background-color: rgb(213, 186, 238);
+    border-bottom: 8px solid palevioletred;
+    margin-inline: auto ;
+}
+
+
+.profile{
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+}
+
+.parent div p,h4{
+    font-size:20px ;
+}
